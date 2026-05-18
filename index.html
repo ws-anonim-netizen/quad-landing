@@ -1,0 +1,582 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>SUNDAY MOTORS — премиальные квадроциклы</title>
+<meta name="description" content="Официальный дилер премиальных квадроциклов. Polaris, CFMOTO, BRP, Yamaha. Гарантия 2 года, доставка по РФ, trade-in, рассрочка 0%." />
+<meta name="theme-color" content="#fafaf9" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;700;800&display=swap" rel="stylesheet" />
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          stone: { 950: '#0c0a09' },
+          accent: { DEFAULT: '#c2410c', soft: '#fed7aa' }
+        },
+        fontFamily: {
+          sans: ['Inter', 'system-ui', 'sans-serif'],
+          display: ['Manrope', 'Inter', 'sans-serif']
+        }
+      }
+    }
+  }
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  body { font-feature-settings: "ss01", "cv11"; background: #fafaf9; color: #0c0a09; }
+  .grain::before {
+    content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .35;
+    background-image: url("data:image/svg+xml;utf8,<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.06 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+    mix-blend-mode: multiply;
+  }
+  .hero-gradient {
+    background:
+      radial-gradient(60% 60% at 80% 20%, rgba(254,215,170,.55) 0%, transparent 60%),
+      radial-gradient(50% 50% at 10% 90%, rgba(254,243,199,.55) 0%, transparent 60%),
+      linear-gradient(180deg, #fafaf9 0%, #f5f5f4 100%);
+  }
+  .gradient-text {
+    background: linear-gradient(120deg, #c2410c 0%, #7c2d12 35%, #0c0a09 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .reveal { opacity: 0; transform: translateY(24px); transition: opacity .8s ease, transform .8s ease; }
+  .reveal.is-visible { opacity: 1; transform: translateY(0); }
+  .marquee { display: flex; gap: 4rem; animation: marquee 35s linear infinite; }
+  @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  .card-hover { transition: transform .35s ease, box-shadow .35s ease; }
+  .card-hover:hover { transform: translateY(-4px); box-shadow: 0 24px 60px -20px rgba(12,10,9,.18); }
+  .ring-soft { box-shadow: 0 1px 0 rgba(12,10,9,.04), 0 8px 24px -16px rgba(12,10,9,.12); }
+  .btn-primary {
+    background: #0c0a09; color: #fafaf9;
+    transition: transform .2s ease, background .2s ease, box-shadow .2s ease;
+  }
+  .btn-primary:hover { background: #c2410c; transform: translateY(-1px); box-shadow: 0 16px 30px -16px rgba(194,65,12,.55); }
+  .btn-ghost { border: 1px solid rgba(12,10,9,.12); }
+  .btn-ghost:hover { background: rgba(12,10,9,.04); }
+  details[open] summary .chev { transform: rotate(180deg); }
+  .chev { transition: transform .25s ease; }
+</style>
+</head>
+<body class="antialiased font-sans">
+
+<!-- NAV -->
+<header class="fixed top-0 inset-x-0 z-50 backdrop-blur-md bg-white/70 border-b border-stone-200">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 h-16 flex items-center justify-between">
+    <a href="#" class="flex items-center gap-2 font-display font-extrabold tracking-tight text-stone-950">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" class="text-accent">
+        <path d="M3 16c0-2.21 1.79-4 4-4h10c2.21 0 4 1.79 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="6" cy="18" r="2.5" stroke="currentColor" stroke-width="2"/>
+        <circle cx="18" cy="18" r="2.5" stroke="currentColor" stroke-width="2"/>
+        <path d="M8 12l2-5h4l2 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      SUNDAY MOTORS
+    </a>
+    <nav class="hidden md:flex items-center gap-8 text-sm text-stone-600">
+      <a href="#catalog" class="hover:text-stone-950 transition">Каталог</a>
+      <a href="#why" class="hover:text-stone-950 transition">Преимущества</a>
+      <a href="#specs" class="hover:text-stone-950 transition">Сервис</a>
+      <a href="#faq" class="hover:text-stone-950 transition">FAQ</a>
+    </nav>
+    <a href="#lead" class="btn-primary text-sm font-medium px-4 py-2 rounded-full">Подобрать модель</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="relative pt-32 pb-24 lg:pt-40 lg:pb-32 overflow-hidden hero-gradient grain">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-12 gap-12 items-center relative">
+    <div class="lg:col-span-7 reveal">
+      <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/70 border border-stone-200 text-xs text-stone-600 mb-6">
+        <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+        Официальный дилер · 8 брендов в наличии
+      </div>
+      <h1 class="font-display font-extrabold text-5xl md:text-6xl lg:text-7xl leading-[1.02] tracking-tight">
+        Квадроциклы<br/>
+        <span class="gradient-text">для тех, кто не сидит на&nbsp;месте</span>
+      </h1>
+      <p class="mt-6 text-lg text-stone-600 max-w-xl">
+        Premium-сегмент: Polaris, BRP, CFMOTO, Yamaha. Гарантия&nbsp;2&nbsp;года,
+        доставка по всей России, рассрочка&nbsp;0% и&nbsp;trade-in вашего&nbsp;ATV.
+      </p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="#catalog" class="btn-primary px-6 py-3.5 rounded-full font-medium">Смотреть каталог</a>
+        <a href="#lead" class="btn-ghost px-6 py-3.5 rounded-full font-medium text-stone-950">Подбор за&nbsp;1&nbsp;минуту</a>
+      </div>
+      <dl class="mt-12 grid grid-cols-3 gap-6 max-w-lg">
+        <div>
+          <dt class="text-xs uppercase tracking-wider text-stone-500">Моделей</dt>
+          <dd class="font-display font-extrabold text-3xl mt-1">42+</dd>
+        </div>
+        <div>
+          <dt class="text-xs uppercase tracking-wider text-stone-500">Городов</dt>
+          <dd class="font-display font-extrabold text-3xl mt-1">120</dd>
+        </div>
+        <div>
+          <dt class="text-xs uppercase tracking-wider text-stone-500">Гарантия</dt>
+          <dd class="font-display font-extrabold text-3xl mt-1">2&nbsp;года</dd>
+        </div>
+      </dl>
+    </div>
+    <div class="lg:col-span-5 reveal">
+      <div class="relative aspect-[4/5] rounded-3xl overflow-hidden ring-soft bg-stone-100">
+        <img src="https://images.unsplash.com/photo-1626248801379-51a0748a5f96?auto=format&fit=crop&w=1200&q=80"
+             alt="Премиальный квадроцикл" class="w-full h-full object-cover" loading="eager" />
+        <div class="absolute bottom-4 left-4 right-4 backdrop-blur-md bg-white/85 rounded-2xl p-4 flex items-center justify-between">
+          <div>
+            <div class="text-xs text-stone-500">Хит сезона</div>
+            <div class="font-display font-bold text-stone-950">Polaris Sportsman 570</div>
+          </div>
+          <div class="text-right">
+            <div class="text-xs text-stone-500">от</div>
+            <div class="font-display font-bold text-stone-950">890&nbsp;000&nbsp;₽</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BRANDS MARQUEE -->
+<section class="py-10 border-y border-stone-200 bg-white overflow-hidden">
+  <div class="text-center text-xs uppercase tracking-widest text-stone-500 mb-6">Бренды-партнёры</div>
+  <div class="relative">
+    <div class="marquee whitespace-nowrap font-display font-bold text-2xl md:text-3xl text-stone-400">
+      <span>POLARIS</span><span>·</span><span>BRP CAN-AM</span><span>·</span><span>YAMAHA</span><span>·</span>
+      <span>CFMOTO</span><span>·</span><span>HONDA</span><span>·</span><span>STELS</span><span>·</span>
+      <span>SEGWAY</span><span>·</span><span>KAWASAKI</span><span>·</span>
+      <span>POLARIS</span><span>·</span><span>BRP CAN-AM</span><span>·</span><span>YAMAHA</span><span>·</span>
+      <span>CFMOTO</span><span>·</span><span>HONDA</span><span>·</span><span>STELS</span><span>·</span>
+      <span>SEGWAY</span><span>·</span><span>KAWASAKI</span><span>·</span>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section id="why" class="py-24 lg:py-32">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="max-w-2xl reveal">
+      <div class="text-xs uppercase tracking-widest text-accent mb-3">Почему мы</div>
+      <h2 class="font-display font-extrabold text-4xl md:text-5xl tracking-tight">
+        Покупка квадроцикла без&nbsp;неприятных сюрпризов
+      </h2>
+    </div>
+    <div class="mt-14 grid md:grid-cols-2 lg:grid-cols-4 gap-4">
+      <!-- card -->
+      <div class="reveal p-7 rounded-3xl bg-white ring-1 ring-stone-200 card-hover">
+        <div class="w-11 h-11 rounded-2xl bg-stone-950 text-white flex items-center justify-center mb-6">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2l8 4v6c0 5-3.5 9-8 10-4.5-1-8-5-8-10V6l8-4z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3 class="font-display font-bold text-xl">Гарантия 2 года</h3>
+        <p class="mt-2 text-stone-600 text-sm leading-relaxed">Расширенная гарантия от&nbsp;дилера на&nbsp;двигатель и&nbsp;трансмиссию.</p>
+      </div>
+      <div class="reveal p-7 rounded-3xl bg-white ring-1 ring-stone-200 card-hover">
+        <div class="w-11 h-11 rounded-2xl bg-stone-950 text-white flex items-center justify-center mb-6">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="7" cy="18" r="2" stroke="currentColor" stroke-width="2"/><circle cx="17" cy="18" r="2" stroke="currentColor" stroke-width="2"/></svg>
+        </div>
+        <h3 class="font-display font-bold text-xl">Доставка по&nbsp;РФ</h3>
+        <p class="mt-2 text-stone-600 text-sm leading-relaxed">120 городов, доставка под&nbsp;ключ с&nbsp;подготовкой ATV к&nbsp;первой&nbsp;поездке.</p>
+      </div>
+      <div class="reveal p-7 rounded-3xl bg-white ring-1 ring-stone-200 card-hover">
+        <div class="w-11 h-11 rounded-2xl bg-stone-950 text-white flex items-center justify-center mb-6">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <h3 class="font-display font-bold text-xl">Сервис 24/7</h3>
+        <p class="mt-2 text-stone-600 text-sm leading-relaxed">Оригинальные запчасти на&nbsp;складе. Выездная диагностика в&nbsp;3-х регионах.</p>
+      </div>
+      <div class="reveal p-7 rounded-3xl bg-stone-950 text-stone-100 card-hover">
+        <div class="w-11 h-11 rounded-2xl bg-accent text-white flex items-center justify-center mb-6">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M7 7h10v4l3 3-3 3v4H7v-4l-3-3 3-3V7z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        </div>
+        <h3 class="font-display font-bold text-xl">Trade-in</h3>
+        <p class="mt-2 text-stone-300 text-sm leading-relaxed">Сдайте старый ATV — получите до&nbsp;65% от&nbsp;рыночной стоимости в&nbsp;зачёт.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CATALOG -->
+<section id="catalog" class="py-24 lg:py-32 bg-stone-100">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 reveal">
+      <div class="max-w-2xl">
+        <div class="text-xs uppercase tracking-widest text-accent mb-3">Каталог</div>
+        <h2 class="font-display font-extrabold text-4xl md:text-5xl tracking-tight">
+          Хиты сезона&nbsp;2026
+        </h2>
+        <p class="mt-4 text-stone-600">
+          Шесть моделей, которые мы рекомендуем чаще всего — от&nbsp;утилитарных до&nbsp;спортивных.
+        </p>
+      </div>
+      <a href="#lead" class="btn-ghost px-5 py-2.5 rounded-full text-sm font-medium text-stone-950 self-start md:self-end">Полный каталог →</a>
+    </div>
+
+    <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- product -->
+      <article class="reveal group bg-white rounded-3xl overflow-hidden ring-1 ring-stone-200 card-hover">
+        <div class="aspect-[5/4] overflow-hidden bg-stone-100">
+          <img src="https://images.unsplash.com/photo-1622185135505-2d795003994a?auto=format&fit=crop&w=900&q=80"
+               alt="Polaris Sportsman 570" class="w-full h-full object-cover group-hover:scale-105 transition duration-700" loading="lazy"/>
+        </div>
+        <div class="p-6">
+          <div class="flex items-center justify-between text-xs text-stone-500">
+            <span>Polaris · Утилитарный</span>
+            <span class="inline-flex items-center gap-1 px-2 py-1 rounded-full bg-accent-soft text-accent font-medium">Хит</span>
+          </div>
+          <h3 class="mt-2 font-display font-bold text-xl">Sportsman 570</h3>
+          <ul class="mt-3 text-sm text-stone-600 space-y-1">
+            <li>· 44 л.с., 567 см³</li>
+            <li>· Полный привод on-demand</li>
+            <li>· Грузоподъёмность 263 кг</li>
+          </ul>
+          <div class="mt-5 flex items-end justify-between">
+            <div>
+              <div class="text-xs text-stone-500">от</div>
+              <div class="font-display font-bold text-2xl">890 000 ₽</div>
+            </div>
+            <a href="#lead" class="btn-primary px-4 py-2.5 rounded-full text-sm font-medium">В корзину</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="reveal group bg-white rounded-3xl overflow-hidden ring-1 ring-stone-200 card-hover">
+        <div class="aspect-[5/4] overflow-hidden bg-stone-100">
+          <img src="https://images.unsplash.com/photo-1611149384239-a6c9d4eaf4f0?auto=format&fit=crop&w=900&q=80"
+               alt="CFMOTO CFORCE 1000" class="w-full h-full object-cover group-hover:scale-105 transition duration-700" loading="lazy"/>
+        </div>
+        <div class="p-6">
+          <div class="flex items-center justify-between text-xs text-stone-500">
+            <span>CFMOTO · Туринг</span>
+            <span class="inline-flex items-center gap-1 px-2 py-1 rounded-full bg-stone-100 text-stone-700 font-medium">В наличии</span>
+          </div>
+          <h3 class="mt-2 font-display font-bold text-xl">CFORCE 1000 Overland</h3>
+          <ul class="mt-3 text-sm text-stone-600 space-y-1">
+            <li>· 79 л.с., V-twin</li>
+            <li>· EPS, лебёдка 1360 кг</li>
+            <li>· Подогрев руля и&nbsp;сидений</li>
+          </ul>
+          <div class="mt-5 flex items-end justify-between">
+            <div>
+              <div class="text-xs text-stone-500">от</div>
+              <div class="font-display font-bold text-2xl">1 240 000 ₽</div>
+            </div>
+            <a href="#lead" class="btn-primary px-4 py-2.5 rounded-full text-sm font-medium">В корзину</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="reveal group bg-white rounded-3xl overflow-hidden ring-1 ring-stone-200 card-hover">
+        <div class="aspect-[5/4] overflow-hidden bg-stone-100">
+          <img src="https://images.unsplash.com/photo-1635186547921-09ebd97a3d20?auto=format&fit=crop&w=900&q=80"
+               alt="BRP Can-Am Outlander" class="w-full h-full object-cover group-hover:scale-105 transition duration-700" loading="lazy"/>
+        </div>
+        <div class="p-6">
+          <div class="flex items-center justify-between text-xs text-stone-500">
+            <span>Can-Am · Спорт</span>
+            <span class="inline-flex items-center gap-1 px-2 py-1 rounded-full bg-emerald-50 text-emerald-700 font-medium">Premium</span>
+          </div>
+          <h3 class="mt-2 font-display font-bold text-xl">Outlander 850 X mr</h3>
+          <ul class="mt-3 text-sm text-stone-600 space-y-1">
+            <li>· 78 л.с., Rotax V-twin</li>
+            <li>· Шноркель, защита днища</li>
+            <li>· Подвеска FOX Float QS3</li>
+          </ul>
+          <div class="mt-5 flex items-end justify-between">
+            <div>
+              <div class="text-xs text-stone-500">от</div>
+              <div class="font-display font-bold text-2xl">1 690 000 ₽</div>
+            </div>
+            <a href="#lead" class="btn-primary px-4 py-2.5 rounded-full text-sm font-medium">В корзину</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="reveal group bg-white rounded-3xl overflow-hidden ring-1 ring-stone-200 card-hover">
+        <div class="aspect-[5/4] overflow-hidden bg-stone-100">
+          <img src="https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?auto=format&fit=crop&w=900&q=80"
+               alt="Yamaha Grizzly 700" class="w-full h-full object-cover group-hover:scale-105 transition duration-700" loading="lazy"/>
+        </div>
+        <div class="p-6">
+          <div class="flex items-center justify-between text-xs text-stone-500">
+            <span>Yamaha · Универсал</span>
+            <span class="inline-flex items-center gap-1 px-2 py-1 rounded-full bg-stone-100 text-stone-700 font-medium">В наличии</span>
+          </div>
+          <h3 class="mt-2 font-display font-bold text-xl">Grizzly 700 EPS</h3>
+          <ul class="mt-3 text-sm text-stone-600 space-y-1">
+            <li>· 46 л.с., 686 см³</li>
+            <li>· Ultramatic CVT</li>
+            <li>· Электроусилитель руля</li>
+          </ul>
+          <div class="mt-5 flex items-end justify-between">
+            <div>
+              <div class="text-xs text-stone-500">от</div>
+              <div class="font-display font-bold text-2xl">1 090 000 ₽</div>
+            </div>
+            <a href="#lead" class="btn-primary px-4 py-2.5 rounded-full text-sm font-medium">В корзину</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="reveal group bg-white rounded-3xl overflow-hidden ring-1 ring-stone-200 card-hover">
+        <div class="aspect-[5/4] overflow-hidden bg-stone-100">
+          <img src="https://images.unsplash.com/photo-1567789884554-0b844b597180?auto=format&fit=crop&w=900&q=80"
+               alt="Stels Guepard 800" class="w-full h-full object-cover group-hover:scale-105 transition duration-700" loading="lazy"/>
+        </div>
+        <div class="p-6">
+          <div class="flex items-center justify-between text-xs text-stone-500">
+            <span>Stels · Рабочий</span>
+            <span class="inline-flex items-center gap-1 px-2 py-1 rounded-full bg-stone-100 text-stone-700 font-medium">В наличии</span>
+          </div>
+          <h3 class="mt-2 font-display font-bold text-xl">Guepard 800 G</h3>
+          <ul class="mt-3 text-sm text-stone-600 space-y-1">
+            <li>· 54 л.с., 760 см³</li>
+            <li>· Гидроусилитель, лебёдка</li>
+            <li>· Гарантия 3 года</li>
+          </ul>
+          <div class="mt-5 flex items-end justify-between">
+            <div>
+              <div class="text-xs text-stone-500">от</div>
+              <div class="font-display font-bold text-2xl">780 000 ₽</div>
+            </div>
+            <a href="#lead" class="btn-primary px-4 py-2.5 rounded-full text-sm font-medium">В корзину</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="reveal group bg-white rounded-3xl overflow-hidden ring-1 ring-stone-200 card-hover">
+        <div class="aspect-[5/4] overflow-hidden bg-stone-100">
+          <img src="https://images.unsplash.com/photo-1581281658025-22f73be1bf0b?auto=format&fit=crop&w=900&q=80"
+               alt="Segway Snarler" class="w-full h-full object-cover group-hover:scale-105 transition duration-700" loading="lazy"/>
+        </div>
+        <div class="p-6">
+          <div class="flex items-center justify-between text-xs text-stone-500">
+            <span>Segway · Новинка</span>
+            <span class="inline-flex items-center gap-1 px-2 py-1 rounded-full bg-accent-soft text-accent font-medium">2026</span>
+          </div>
+          <h3 class="mt-2 font-display font-bold text-xl">Snarler AT6 L Limited</h3>
+          <ul class="mt-3 text-sm text-stone-600 space-y-1">
+            <li>· 48 л.с., 570 см³</li>
+            <li>· LCD-дисплей, BLE-ключ</li>
+            <li>· LED-оптика по&nbsp;кругу</li>
+          </ul>
+          <div class="mt-5 flex items-end justify-between">
+            <div>
+              <div class="text-xs text-stone-500">от</div>
+              <div class="font-display font-bold text-2xl">960 000 ₽</div>
+            </div>
+            <a href="#lead" class="btn-primary px-4 py-2.5 rounded-full text-sm font-medium">В корзину</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SPECS / SHOWCASE -->
+<section id="specs" class="py-24 lg:py-32">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-2 gap-12 items-center">
+    <div class="reveal">
+      <div class="text-xs uppercase tracking-widest text-accent mb-3">Сервис под&nbsp;ключ</div>
+      <h2 class="font-display font-extrabold text-4xl md:text-5xl tracking-tight">
+        От&nbsp;выбора до&nbsp;первой грязи — мы рядом
+      </h2>
+      <p class="mt-5 text-stone-600 text-lg max-w-xl">
+        Подбираем модель под&nbsp;ваш маршрут: грязь, песок, снег или дальние трофи.
+        Готовим квадроцикл к&nbsp;выдаче — обкатка, регистрация, страховка, экипировка.
+      </p>
+      <ul class="mt-8 space-y-4">
+        <li class="flex gap-4 reveal">
+          <div class="w-9 h-9 rounded-full bg-stone-950 text-white grid place-items-center shrink-0 font-display font-bold">1</div>
+          <div>
+            <div class="font-display font-bold">Подбор и&nbsp;тест-драйв</div>
+            <div class="text-stone-600 text-sm">2&nbsp;часа на&nbsp;нашем полигоне в&nbsp;Подмосковье. 6&nbsp;моделей за&nbsp;один заезд.</div>
+          </div>
+        </li>
+        <li class="flex gap-4 reveal">
+          <div class="w-9 h-9 rounded-full bg-stone-950 text-white grid place-items-center shrink-0 font-display font-bold">2</div>
+          <div>
+            <div class="font-display font-bold">Оформление и&nbsp;регистрация</div>
+            <div class="text-stone-600 text-sm">Делаем за&nbsp;вас: ПСМ, постановка в&nbsp;Гостехнадзоре, страховка.</div>
+          </div>
+        </li>
+        <li class="flex gap-4 reveal">
+          <div class="w-9 h-9 rounded-full bg-stone-950 text-white grid place-items-center shrink-0 font-display font-bold">3</div>
+          <div>
+            <div class="font-display font-bold">Подготовка и&nbsp;доставка</div>
+            <div class="text-stone-600 text-sm">Обкатка, антикор, защита днища, лебёдка. Доставка прицепом до&nbsp;двери.</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+    <div class="reveal grid grid-cols-2 gap-4">
+      <div class="rounded-3xl overflow-hidden aspect-[4/5] bg-stone-100 ring-soft">
+        <img src="https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?auto=format&fit=crop&w=800&q=80" alt="" class="w-full h-full object-cover" loading="lazy"/>
+      </div>
+      <div class="rounded-3xl overflow-hidden aspect-[4/5] bg-stone-100 ring-soft mt-10">
+        <img src="https://images.unsplash.com/photo-1542220079-3df169994f00?auto=format&fit=crop&w=800&q=80" alt="" class="w-full h-full object-cover" loading="lazy"/>
+      </div>
+      <div class="rounded-3xl overflow-hidden aspect-[4/5] bg-stone-100 ring-soft -mt-6 col-span-2 h-44">
+        <img src="https://images.unsplash.com/photo-1622185135505-2d795003994a?auto=format&fit=crop&w=1400&q=80" alt="" class="w-full h-full object-cover" loading="lazy"/>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIAL -->
+<section class="py-24 lg:py-32 bg-stone-950 text-stone-100 relative overflow-hidden">
+  <div class="absolute inset-0 opacity-20" style="background:radial-gradient(60% 60% at 80% 20%, rgba(194,65,12,.55) 0%, transparent 60%)"></div>
+  <div class="max-w-4xl mx-auto px-6 lg:px-10 relative">
+    <div class="text-xs uppercase tracking-widest text-accent mb-6 reveal">Отзыв клиента</div>
+    <blockquote class="reveal font-display font-extrabold text-3xl md:text-4xl lg:text-5xl leading-tight tracking-tight">
+      «Брал Outlander 850 X&nbsp;mr — собрали идеально:&nbsp;шноркель, защита,
+      лебёдка. Через&nbsp;неделю уехали на&nbsp;трофи в&nbsp;Карелию, не&nbsp;подвёл ни&nbsp;разу.»
+    </blockquote>
+    <div class="mt-8 flex items-center gap-4 reveal">
+      <div class="w-12 h-12 rounded-full bg-stone-800 grid place-items-center font-display font-bold">АП</div>
+      <div>
+        <div class="font-display font-bold">Андрей П.</div>
+        <div class="text-sm text-stone-400">Москва · клиент с&nbsp;2024 года</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LEAD FORM -->
+<section id="lead" class="py-24 lg:py-32 bg-stone-100">
+  <div class="max-w-5xl mx-auto px-6 lg:px-10">
+    <div class="rounded-3xl bg-white ring-1 ring-stone-200 p-8 md:p-12 shadow-xl shadow-stone-950/5">
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+        <div class="reveal">
+          <div class="text-xs uppercase tracking-widest text-accent mb-3">Заявка</div>
+          <h2 class="font-display font-extrabold text-3xl md:text-4xl tracking-tight">
+            Подберём ATV под&nbsp;ваши задачи за&nbsp;1&nbsp;минуту
+          </h2>
+          <p class="mt-4 text-stone-600">
+            Оставьте номер — менеджер перезвонит в&nbsp;течение 10&nbsp;минут, уточнит маршрут
+            и&nbsp;бюджет, пришлёт 3&nbsp;подходящие модели с&nbsp;ценами.
+          </p>
+          <ul class="mt-6 space-y-2 text-sm text-stone-600">
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-accent"></span>Без спама и&nbsp;давления</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-accent"></span>Подбор по&nbsp;вашему бюджету</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-accent"></span>Гарантия лучшей цены</li>
+          </ul>
+        </div>
+        <form class="reveal space-y-4" onsubmit="event.preventDefault(); this.querySelector('button').textContent='Заявка отправлена ✓'; this.reset();">
+          <label class="block">
+            <span class="text-xs uppercase tracking-wider text-stone-500">Ваше имя</span>
+            <input required type="text" placeholder="Иван"
+              class="mt-1 w-full px-4 py-3.5 rounded-xl bg-stone-50 border border-stone-200 focus:border-stone-950 focus:ring-0 outline-none transition"/>
+          </label>
+          <label class="block">
+            <span class="text-xs uppercase tracking-wider text-stone-500">Телефон</span>
+            <input required type="tel" placeholder="+7 (___) ___-__-__"
+              class="mt-1 w-full px-4 py-3.5 rounded-xl bg-stone-50 border border-stone-200 focus:border-stone-950 focus:ring-0 outline-none transition"/>
+          </label>
+          <label class="block">
+            <span class="text-xs uppercase tracking-wider text-stone-500">Что интересует</span>
+            <select class="mt-1 w-full px-4 py-3.5 rounded-xl bg-stone-50 border border-stone-200 focus:border-stone-950 focus:ring-0 outline-none transition">
+              <option>Утилитарный (рабочий)</option>
+              <option>Туринг / дальние поездки</option>
+              <option>Спортивный</option>
+              <option>Ещё не&nbsp;определился</option>
+            </select>
+          </label>
+          <button type="submit" class="btn-primary w-full px-6 py-4 rounded-xl font-medium">Получить подборку</button>
+          <p class="text-xs text-stone-500">Нажимая кнопку, вы&nbsp;соглашаетесь с&nbsp;политикой конфиденциальности.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="py-24 lg:py-32">
+  <div class="max-w-3xl mx-auto px-6 lg:px-10">
+    <div class="text-xs uppercase tracking-widest text-accent mb-3 reveal">Вопросы и ответы</div>
+    <h2 class="font-display font-extrabold text-4xl md:text-5xl tracking-tight mb-12 reveal">
+      Частые вопросы
+    </h2>
+    <div class="space-y-3">
+      <details class="group bg-white ring-1 ring-stone-200 rounded-2xl px-6 py-5 reveal">
+        <summary class="cursor-pointer list-none flex items-center justify-between font-display font-bold">
+          Нужны ли права на&nbsp;квадроцикл?
+          <span class="chev">▾</span>
+        </summary>
+        <p class="mt-3 text-stone-600">Для квадроциклов с&nbsp;объёмом двигателя свыше 50&nbsp;см³ нужна категория&nbsp;A1 (тракторные права). Мы&nbsp;помогаем со&nbsp;всеми документами.</p>
+      </details>
+      <details class="group bg-white ring-1 ring-stone-200 rounded-2xl px-6 py-5 reveal">
+        <summary class="cursor-pointer list-none flex items-center justify-between font-display font-bold">
+          Возможна&nbsp;ли рассрочка?
+          <span class="chev">▾</span>
+        </summary>
+        <p class="mt-3 text-stone-600">Да: рассрочка 0% до&nbsp;24&nbsp;месяцев через банки-партнёры. Первый взнос&nbsp;от&nbsp;20%.</p>
+      </details>
+      <details class="group bg-white ring-1 ring-stone-200 rounded-2xl px-6 py-5 reveal">
+        <summary class="cursor-pointer list-none flex items-center justify-between font-display font-bold">
+          Сколько идёт доставка в&nbsp;регион?
+          <span class="chev">▾</span>
+        </summary>
+        <p class="mt-3 text-stone-600">3–10 дней в&nbsp;зависимости от&nbsp;региона. Доставка осуществляется специализированным прицепом, ATV приезжает уже подготовленным к&nbsp;эксплуатации.</p>
+      </details>
+      <details class="group bg-white ring-1 ring-stone-200 rounded-2xl px-6 py-5 reveal">
+        <summary class="cursor-pointer list-none flex items-center justify-between font-display font-bold">
+          Что входит в&nbsp;гарантию?
+          <span class="chev">▾</span>
+        </summary>
+        <p class="mt-3 text-stone-600">2&nbsp;года или 20&nbsp;000&nbsp;км — двигатель, КПП, мосты, рама. Расходники и&nbsp;последствия аварий не&nbsp;покрываются.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-stone-950 text-stone-400 py-16">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 grid md:grid-cols-4 gap-10">
+    <div class="md:col-span-2">
+      <div class="flex items-center gap-2 text-stone-100 font-display font-extrabold tracking-tight text-xl">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" class="text-accent">
+          <path d="M3 16c0-2.21 1.79-4 4-4h10c2.21 0 4 1.79 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="6" cy="18" r="2.5" stroke="currentColor" stroke-width="2"/>
+          <circle cx="18" cy="18" r="2.5" stroke="currentColor" stroke-width="2"/>
+          <path d="M8 12l2-5h4l2 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        SUNDAY MOTORS
+      </div>
+      <p class="mt-4 text-sm max-w-md">Официальный дилер премиальных квадроциклов в&nbsp;России. 8&nbsp;брендов, гарантия 2&nbsp;года, доставка в&nbsp;120&nbsp;городов.</p>
+    </div>
+    <div>
+      <div class="text-xs uppercase tracking-widest text-stone-500 mb-4">Контакты</div>
+      <div class="text-stone-200 font-display font-bold">+7 800 350-00-00</div>
+      <div class="text-sm mt-1">hello@sunday-team.pro</div>
+      <div class="text-sm mt-3">Москва, Дмитровское ш., 71</div>
+    </div>
+    <div>
+      <div class="text-xs uppercase tracking-widest text-stone-500 mb-4">Меню</div>
+      <ul class="space-y-2 text-sm">
+        <li><a href="#catalog" class="hover:text-stone-100 transition">Каталог</a></li>
+        <li><a href="#why" class="hover:text-stone-100 transition">Преимущества</a></li>
+        <li><a href="#specs" class="hover:text-stone-100 transition">Сервис</a></li>
+        <li><a href="#faq" class="hover:text-stone-100 transition">FAQ</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 mt-12 pt-8 border-t border-stone-900 text-xs flex flex-wrap gap-3 justify-between">
+    <div>© 2026 SUNDAY MOTORS. Все права защищены.</div>
+    <div>Цены не&nbsp;являются публичной офертой.</div>
+  </div>
+</footer>
+
+<script>
+  // Reveal on scroll
+  const io = new IntersectionObserver((entries) => {
+    for (const e of entries) {
+      if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); }
+    }
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+</script>
+</body>
+</html>
